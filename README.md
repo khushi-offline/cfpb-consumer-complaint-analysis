@@ -1,49 +1,71 @@
 CFPB Consumer Complaint Analysis
 
-Project Overview
+An Exploratory Data Analysis Project on Consumer Financial Complaints
 
-This project analyzes consumer complaints submitted to the Consumer Financial Protection Bureau (CFPB) to identify complaint patterns, understand major consumer issues, and examine company response performance.
+""Python" (https://img.shields.io/badge/Python-3.x-blue?logo=python)" (https://www.python.org/)
+""Pandas" (https://img.shields.io/badge/Library-Pandas-150458?logo=pandas)" (https://pandas.pydata.org/)
+""NumPy" (https://img.shields.io/badge/Library-NumPy-013243?logo=numpy)" (https://numpy.org/)
+""Platform" (https://img.shields.io/badge/Platform-Google%20Colab-orange?logo=googlecolab)" (https://colab.research.google.com/)
 
-The analysis focuses on six financial product categories using Python, NumPy, and Pandas.
+---
 
-Dataset
+1. Project Overview
 
-- Source: "Consumer Financial Protection Bureau – Consumer Complaint Database" (https://www.consumerfinance.gov/data-research/consumer-complaints/)
-- Records analyzed: 82,992
-- Time period: October 1 – November 29, 2026
-- Columns: 15
-- Product categories: 6
+This project investigates consumer complaints submitted to the Consumer Financial Protection Bureau (CFPB) to understand complaint patterns across financial products, identify major debt collection issues, and examine company response performance.
 
-This is a filtered sample of the CFPB database, not the complete database.
+The analysis uses Python-based data analysis techniques to transform raw complaint records into meaningful findings and visual insights.
 
-Key Findings
+2. Dataset at a Glance
 
-1. Debt collection had the highest complaint volume, with 37,843 complaints.
-2. Attempts to collect debt not owed represented 50.86% of debt collection complaints.
-3. The overall timely response rate was 98.29%.
-4. Debt collection had the lowest timely response rate among the six product categories, at 97.18%.
-5. The average daily debt collection complaint count was lower in November than in October in this selected period.
+Description| Details
+Data Source| CFPB Consumer Complaint Database
+Records Analyzed| 82,992
+Number of Columns| 15
+Product Categories| 6
+Analysis Period| October 1 – November 29, 2026
 
-Analysis Performed
+Data source: "CFPB Consumer Complaint Database" (https://www.consumerfinance.gov/data-research/consumer-complaints/)
 
-- Data loading and inspection
-- Data cleaning and validation
-- Complaint distribution by product
-- Debt collection issue analysis
-- Company-level complaint analysis
-- Company response and timeliness analysis
-- Monthly and weekday complaint patterns
+Note: This project uses a filtered sample of the CFPB database, not the complete database.
 
-Visualizations
+3. Key Findings
 
-The charts are available in the ""images"" (images/) folder:
+- Highest complaint volume: Debt collection recorded 37,843 complaints, the highest among the six product categories.
+- Major debt collection issue: Attempts to collect debt not owed accounted for 50.86% of debt collection complaints.
+- Overall response timeliness: 98.29% of complaints received a timely response.
+- Lowest product-level timely response rate: Debt collection recorded 97.18%.
+- Monthly comparison: The average daily debt collection complaint count was lower in November than in October during the selected period.
 
-- Complaints by Product
-- Debt Collection Complaints by Issue
-- Timely Response Rate by Product
-- Average Daily Debt Collection Complaints by Month
+4. Analysis Performed
 
-Repository Structure
+The project covers the following stages:
+
+1. Data Understanding – Examining dataset structure, dimensions, data types, and columns.
+2. Data Cleaning & Validation – Checking missing values, duplicate complaint IDs, and data consistency.
+3. Exploratory Data Analysis – Investigating complaint distribution across financial products.
+4. Issue Analysis – Identifying the most frequently reported debt collection issues.
+5. Company Analysis – Examining complaint volumes and company response patterns.
+6. Time-Based Analysis – Comparing complaint patterns by month and weekday.
+7. Insights & Reporting – Summarizing findings and documenting analytical limitations.
+
+5. Visual Insights
+
+The visualizations created during the analysis are available in the ""images"" (images/) directory.
+
+Visualization| Description
+Complaints by Product| Compares complaint volumes across six product categories.
+Debt Collection Issues| Highlights the most frequently reported debt collection issues.
+Timely Response Rate| Compares response timeliness across product categories.
+Monthly Average Complaints| Compares average daily debt collection complaints across the two months.
+
+6. Tools & Technologies
+
+- Programming Language: Python
+- Libraries: Pandas, NumPy
+- Development Environment: Google Colab / Jupyter Notebook
+- Version Control & Portfolio: GitHub
+
+7. Repository Structure
 
 cfpb-consumer-complaint-analysis/
 │
@@ -63,26 +85,22 @@ cfpb-consumer-complaint-analysis/
 ├── .gitignore
 └── README.md
 
-Tools & Technologies
+8. Important Limitations
 
-- Python
-- NumPy
-- Pandas
-- Jupyter Notebook / Google Colab
-- GitHub
+- The analysis is based on a filtered sample of 82,992 complaints covering October 1 to November 29, 2026.
+- Complaint counts alone do not establish company quality or wrongdoing.
+- A timely response does not necessarily indicate consumer satisfaction or issue resolution.
+- The two-month comparison should not be interpreted as a long-term trend.
+- The findings describe reported complaints, not the total number of underlying consumer problems.
 
-Important Limitations
+9. Project Outcome
 
-- The analysis uses a filtered sample of 82,992 complaints.
-- The selected period covers only October and November 2026.
-- Complaint counts do not establish company quality or wrongdoing.
-- A timely response does not necessarily mean the consumer's issue was resolved or that the consumer was satisfied.
-- The observed monthly differences should not be interpreted as long-term trends.
+This project demonstrates practical data analysis skills, including data inspection, cleaning, validation, aggregation, exploratory analysis, and communicating findings through visualizations and a structured report.
 
-Project Outcome
+It also highlights how publicly available consumer complaint data can be used to investigate patterns and generate evidence-based observations.
 
-This project demonstrates practical skills in data cleaning, exploratory data analysis, data validation, grouping, aggregation, and communicating findings through visualizations and reporting.
+---
 
-Data Source
+Author: Data Science Student
 
-"CFPB Consumer Complaint Database" (https://www.consumerfinance.gov/data-research/consumer-complaints/)
+Dataset Source: "Consumer Financial Protection Bureau" (https://www.consumerfinance.gov/data-research/consumer-complaints/)
